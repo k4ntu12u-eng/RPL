@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Data Laporan</h2>
+
+<ul>
+{% for l in laporan %}
+<li>
+    <a href="/laporan/{{ l.id }}/">Detail Laporan</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}

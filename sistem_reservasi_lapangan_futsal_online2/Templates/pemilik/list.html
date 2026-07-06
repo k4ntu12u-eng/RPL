@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Data Pemilik</h2>
+
+<ul>
+{% for p in pemilik %}
+<li>
+    {{ p.nama }}
+    <a href="/pemilik/{{ p.id }}/">Detail</a>
+</li>
+{% endfor %}
+</ul>
+{% endblock %}
