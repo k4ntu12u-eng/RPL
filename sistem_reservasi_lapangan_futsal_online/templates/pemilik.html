@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Pemilik Lapangan</title>
+</head>
+<body>
+
+<h2>Data Pemilik Lapangan</h2>
+
+<p>
+    <a href="{% url 'pemilik_tambah' %}">Tambah Pemilik</a> |
+    <a href="{% url 'index' %}">Kembali ke Home</a>
+</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+
+<tr>
+    <th>ID</th>
+    <th>Nama</th>
+    <th>No HP</th>
+    <th>Aksi</th>
+</tr>
+
+{% for pemilik in data %}
+<tr>
+    <td>{{ pemilik.id }}</td>
+    <td>{{ pemilik.nama }}</td>
+    <td>{{ pemilik.no_hp }}</td>
+    <td>
+        <a href="{% url 'pemilik_detail' pemilik.id %}">Detail</a> |
+        <a href="{% url 'pemilik_edit' pemilik.id %}">Edit</a> |
+        <a href="{% url 'pemilik_hapus' pemilik.id %}">Hapus</a>
+    </td>
+</tr>
+
+{% empty %}
+<tr>
+    <td colspan="4" align="center">Belum ada data.</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

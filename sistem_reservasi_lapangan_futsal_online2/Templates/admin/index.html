@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Admin - Daftar Admin</title>
+</head>
+<body>
+    <h1>Panel Manajemen Admin</h1>
+    
+    <p><a href="{% url 'tambah_admin' %}">[+] Tambah Admin Baru</a></p>
+    <p><a href="/">Kembali ke Beranda Utama</a></p>
+
+    <hr>
+
+    <h3>Daftar Admin Sistem</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID Admin</th>
+                <th>Nama</th>
+                <th>Peran</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1</td>
+                <td>Firdaus</td>
+                <td>Super Admin</td>
+                <td>
+                    <a href="{% url 'detail_admin' id=1 %}">Detail</a> | 
+                    <a href="{% url 'edit_admin' id=1 %}">Edit</a> | 
+                    <a href="{% url 'hapus_admin' id=1 %}">Hapus</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

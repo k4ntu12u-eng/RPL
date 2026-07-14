@@ -1,11 +1,30 @@
-{% extends 'base.html' %}
-{% block content %}
-<h2>Edit lapangan</h2>
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Data Lapangan</title>
+</head>
+<body>
+    <h1>Ubah Informasi Lapangan #301</h1>
+    <p><a href="{% url 'lapangan_index' %}">Batal & Kembali</a></p>
+    <hr>
 
-<form method="post">
-{% csrf_token %}
-{{ form.as_p }}
-<button type="submit">Update</button>
-</form>
-
-{% endblock %}
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama_lapangan">Nama Lapangan:</label></td>
+                <td><input type="text" id="nama_lapangan" name="nama_lapangan" value="Lapangan Futsal A (Sintetis)" required></td>
+            </tr>
+            <tr>
+                <td><label for="harga_sewa">Harga Sewa (Rp):</label></td>
+                <td><input type="number" id="harga_sewa" name="harga_sewa" value="150000" required></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Perbarui Informasi</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

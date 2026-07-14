@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hapus Lapangan</title>
+</head>
+<body>
+
+<h2>Hapus Lapangan</h2>
+
+<p>Apakah Anda yakin ingin menghapus data berikut?</p>
+
+<p><b>{{ lapangan.nama_lapangan }}</b></p>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<button type="submit">
+Ya, Hapus
+</button>
+
+</form>
+
+<br>
+
+<a href="{% url 'lapangan' %}">
+Batal
+</a>
+
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Lapangan</title>
+</head>
+<body>
+    <h1>Manajemen Data Lapangan</h1>
+    
+    <p><a href="{% url 'tambah_lapangan' %}">[+] Tambah Lapangan Baru</a></p>
+    <p><a href="/">Kembali ke Beranda</a></p>
+
+    <hr>
+
+    <h3>Daftar Lapangan yang Tersedia</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID Lapangan</th>
+                <th>Nama Lapangan</th>
+                <th>Harga Sewa / Jam</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>301</td>
+                <td>Lapangan Futsal A (Sintetis)</td>
+                <td>Rp 150.000</td>
+                <td>
+                    <a href="{% url 'detail_lapangan' id=301 %}">Detail</a> | 
+                    <a href="{% url 'edit_lapangan' id=301 %}">Edit</a> | 
+                    <a href="{% url 'hapus_lapangan' id=301 %}">Hapus</a>
+                </td>
+            </tr>
+            <tr>
+                <td>302</td>
+                <td>Lapangan Badminton B</td>
+                <td>Rp 50.000</td>
+                <td>
+                    <a href="{% url 'detail_lapangan' id=302 %}">Detail</a> | 
+                    <a href="{% url 'edit_lapangan' id=302 %}">Edit</a> | 
+                    <a href="{% url 'hapus_lapangan' id=302 %}">Hapus</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Booking Lapangan</title>
+</head>
+<body>
+    <h1>Modul Manajemen Booking Lapangan</h1>
+    
+    <p><a href="{% url 'tambah_booking' %}">[+] Buat Booking Baru</a></p>
+    <p><a href="/">Kembali ke Beranda</a></p>
+
+    <hr>
+
+    <h3>Data Riwayat Booking</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID Booking</th>
+                <th>ID Pelanggan</th>
+                <th>ID Lapangan</th>
+                <th>Tanggal Main</th>
+                <th>Slot Waktu</th>
+                <th>Status Booking</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Contoh data statis simulasi dari database -->
+            <tr>
+                <td>101</td>
+                <td>201 (Budi)</td>
+                <td>301 (Lapangan A)</td>
+                <td>2026-07-10</td>
+                <td>16:00 - 18:00</td>
+                <td><strong style="color: orange;">Menunggu Pembayaran</strong></td>
+                <td>
+                    <a href="{% url 'detail_booking' id=101 %}">Detail</a> | 
+                    <a href="{% url 'edit_booking' id=101 %}">Edit</a> | 
+                    <a href="{% url 'hapus_booking' id=101 %}">Hapus</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

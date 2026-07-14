@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Booking</title>
+</head>
+<body>
+
+<h2>Detail Booking</h2>
+
+<p><b>ID</b> : {{ booking.id }}</p>
+<p><b>Pelanggan</b> : {{ booking.pelanggan }}</p>
+<p><b>Lapangan</b> : {{ booking.lapangan }}</p>
+<p><b>Tanggal Main</b> : {{ booking.tanggal_main }}</p>
+<p><b>Slot Waktu</b> : {{ booking.slot_waktu }}</p>
+<p><b>Status Booking</b> : {{ booking.status_booking }}</p>
+
+<br>
+
+<a href="{% url 'booking' %}">Kembali</a>
+
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Booking</title>
+</head>
+<body>
+
+<h2>Hapus Booking</h2>
+
+<p>Apakah Anda yakin ingin menghapus data booking berikut?</p>
+
+<p><b>Pelanggan:</b> {{ booking.pelanggan }}</p>
+<p><b>Lapangan:</b> {{ booking.lapangan }}</p>
+<p><b>Tanggal Main:</b> {{ booking.tanggal_main }}</p>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <button type="submit">Ya, Hapus</button>
+    <a href="{% url 'booking' %}">Batal</a>
+
+</form>
+
+</body>
+</html>

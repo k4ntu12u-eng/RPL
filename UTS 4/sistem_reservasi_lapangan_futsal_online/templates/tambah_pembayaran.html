@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Pembayaran</title>
+</head>
+
+<body>
+
+<h2>Tambah Pembayaran</h2>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <p>
+        <label>Booking:</label><br>
+        {{ form.booking }}
+    </p>
+
+
+    <p>
+        <label>Admin:</label><br>
+        {{ form.admin }}
+    </p>
+
+
+    <p>
+        <label>Tanggal Bayar:</label><br>
+        {{ form.tanggal_bayar }}
+    </p>
+
+
+    <p>
+        <label>Total Bayar:</label><br>
+        {{ form.total_bayar }}
+    </p>
+
+
+    <p>
+        <label>Status Pembayaran:</label><br>
+        {{ form.status_pembayaran }}
+    </p>
+
+
+    <button type="submit">
+        Simpan
+    </button>
+
+</form>
+
+
+<br>
+
+<a href="{% url 'pembayaran' %}">
+    Kembali
+</a>
+
+
+
+<script>
+
+document.getElementById("id_booking").addEventListener("change", function(){
+
+    let booking_id = this.value;
+
+    if(booking_id){
+
+        fetch("{% url 'ambil_harga' 0 %}".replace("0", booking_id))
+
+        .then(response => response.json())
+
+        .then(data => {
+
+            document.getElementById("id_total_bayar").value = data.harga;
+
+        })
+
+        .catch(error => {
+            console.log("Error:", error);
+        });
+
+    }
+
+});
+
+</script>
+</html>

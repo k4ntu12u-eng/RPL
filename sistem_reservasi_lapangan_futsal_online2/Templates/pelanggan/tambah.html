@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Pelanggan</title>
+</head>
+<body>
+    <h1>Tambah Pelanggan Baru</h1>
+    <p><a href="{% url 'pelanggan_index' %}">Kembali ke Daftar</a></p>
+    <hr>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama">Nama Pelanggan:</label></td>
+                <td><input type="text" id="nama" name="nama" required></td>
+            </tr>
+            <tr>
+                <td><label for="no_hp">No. HP:</label></td>
+                <td><input type="text" id="no_hp" name="no_hp" required></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Pelanggan</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

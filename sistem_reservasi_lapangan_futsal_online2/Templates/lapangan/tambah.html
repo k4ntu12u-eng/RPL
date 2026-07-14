@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Lapangan Baru</title>
+</head>
+<body>
+    <h1>Tambah Lapangan Baru</h1>
+    <p><a href="{% url 'lapangan_index' %}">Kembali ke Daftar Lapangan</a></p>
+    <hr>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama_lapangan">Nama Lapangan:</label></td>
+                <td><input type="text" id="nama_lapangan" name="nama_lapangan" required placeholder="Contoh: Lapangan Matras C"></td>
+            </tr>
+            <tr>
+                <td><label for="harga_sewa">Harga Sewa (Rp per Jam):</label></td>
+                <td><input type="number" id="harga_sewa" name="harga_sewa" required placeholder="Contoh: 120000"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Lapangan</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

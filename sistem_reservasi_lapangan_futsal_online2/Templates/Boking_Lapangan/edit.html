@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Data Booking</title>
+</head>
+<body>
+    <h1>Ubah Informasi Booking #101</h1>
+    <p><a href="{% url 'booking_index' %}">Batal & Kembali</a></p>
+    <hr>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="id_pelanggan">ID Pelanggan:</label></td>
+                <td><input type="number" id="id_pelanggan" name="id_pelanggan" value="201" required></td>
+            </tr>
+            <tr>
+                <td><label for="id_lapangan">ID Lapangan:</label></td>
+                <td><input type="number" id="id_lapangan" name="id_lapangan" value="301" required></td>
+            </tr>
+            <tr>
+                <td><label for="tanggal_main">Tanggal Main:</label></td>
+                <td><input type="date" id="tanggal_main" name="tanggal_main" value="2026-07-10" required></td>
+            </tr>
+            <tr>
+                <td><label for="slot_waktu">Slot Waktu:</label></td>
+                <td>
+                    <select id="slot_waktu" name="slot_waktu">
+                        <option value="08:00 - 10:00">08:00 - 10:00</option>
+                        <option value="10:00 - 12:00">10:00 - 12:00</option>
+                        <option value="16:00 - 18:00" selected>16:00 - 18:00</option>
+                        <option value="19:00 - 21:00">19:00 - 21:00</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="status_booking">Status Booking:</label></td>
+                <td>
+                    <select id="status_booking" name="status_booking">
+                        <option value="Menunggu Pembayaran" selected>Menunggu Pembayaran</option>
+                        <option value="Lunas">Lunas</option>
+                        <option value="Dibatalkan">Dibatalkan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Perbarui Data Pemesanan</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

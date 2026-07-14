@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Data Admin</title>
+</head>
+<body>
+    <h1>Detail Admin #1</h1>
+    <p><a href="{% url 'admin_panel' %}">Kembali ke Daftar Admin</a></p>
+    <hr>
+
+    <table cellpadding="5">
+        <tr>
+            <td><strong>ID Admin:</strong></td>
+            <td>1</td>
+        </tr>
+        <tr>
+            <td><strong>Nama Lengkap:</strong></td>
+            <td>Firdaus</td>
+        </tr>
+        <tr>
+            <td><strong>Peran / Jabatan:</strong></td>
+            <td>Super Admin</td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="{% url 'edit_admin' id=1 %}"><button>Edit Data Ini</button></a>
+</body>
+</html>

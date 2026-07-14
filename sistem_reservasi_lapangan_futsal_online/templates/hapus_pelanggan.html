@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Pelanggan</title>
+</head>
+<body>
+
+<h2>Hapus Pelanggan</h2>
+
+<p>Apakah Anda yakin ingin menghapus pelanggan berikut?</p>
+
+<p><b>{{ pelanggan.nama }}</b></p>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <button type="submit">
+        Ya, Hapus
+    </button>
+
+</form>
+
+<br>
+
+<a href="{% url 'pelanggan' %}">
+    Batal
+</a>
+
+</body>
+</html>

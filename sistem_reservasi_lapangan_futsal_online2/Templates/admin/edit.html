@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit Admin</title>
+</head>
+<body>
+
+<h2>EDIT ADMIN</h2>
+
+<hr>
+
+<p>ID Admin : {{ id }}</p>
+
+<a href="/admin-data/{{ id }}/">Detail</a>
+
+<br><br>
+
+<a href="/admin-data/{{ id }}/hapus/">Hapus</a>
+
+<br><br>
+
+<a href="/admin-data/">Kembali</a>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Data Admin</title>
+</head>
+<body>
+    <h1>Edit Data Admin #1</h1>
+    <p><a href="{% url 'admin_panel' %}">Batal & Kembali</a></p>
+    <hr>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama">Nama Admin:</label></td>
+                <td><input type="text" id="nama" name="nama" value="Firdaus" required></td>
+            </tr>
+            <tr>
+                <td><label for="peran">Peran (Role):</label></td>
+                <td>
+                    <select id="peran" name="peran">
+                        <option value="Super Admin" selected>Super Admin</option>
+                        <option value="Petugas Lapangan">Petugas Lapangan</option>
+                        <option value="Keuangan">Keuangan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Perbarui Data</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konfirmasi Hapus Admin</title>
+</head>
+<body>
+    <h1>Konfirmasi Hapus Data</h1>
+    <hr>
+
+    <div style="background-color: #ffcccc; padding: 15px; border: 1px solid #ff0000; display: inline-block;">
+        <p>Apakah Anda yakin ingin menghapus data admin bernama <strong>Firdaus</strong>?</p>
+        <p>Tindakan ini tidak dapat dibatalkan.</p>
+        
+        <form action="" method="POST">
+            {% csrf_token %}
+            <button type="submit" style="background-color: red; color: white;">Ya, Hapus Permanen</button>
+            <a href="{% url 'admin_panel' %}" style="margin-left: 10px;">Batal</a>
+        </form>
+    </div>
+</body>
+</html>

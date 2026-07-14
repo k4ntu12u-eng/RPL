@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konfirmasi Hapus Laporan</title>
+</head>
+<body>
+    <h1>Hapus Arsip Pembukuan Laporan</h1>
+    <hr>
+
+    <div style="background-color: #ffe6e6; padding: 15px; border: 1px solid #cc0000; display: inline-block;">
+        <p>Apakah Anda yakin ingin menghapus berkas data laporan dengan <strong>ID #901</strong>?</p>
+        <p style="color: red;">Peringatan: Tindakan ini dapat memengaruhi pelacakan total laba pemilik.</p>
+        
+        <form action="" method="POST">
+            {% csrf_token %}
+            <button type="submit" style="background-color: #cc0000; color: white; border: none; padding: 6px 12px; cursor: pointer;">Ya, Hapus Permanen</button>
+            <a href="{% url 'laporan_index' %}" style="margin-left: 15px;">Batal/Kembali</a>
+        </form>
+    </div>
+</body>
+</html>

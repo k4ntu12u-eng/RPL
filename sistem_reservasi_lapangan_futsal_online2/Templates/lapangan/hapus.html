@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konfirmasi Hapus Lapangan</title>
+</head>
+<body>
+    <h1>Hapus Data Lapangan</h1>
+    <hr>
+
+    <div style="background-color: #ffe6e6; padding: 15px; border: 1px solid #cc0000; display: inline-block;">
+        <p>Apakah Anda yakin ingin menghapus <strong>Lapangan Futsal A (Sintetis)</strong> dari sistem?</p>
+        <p>Peringatan: Lapangan yang dihapus tidak akan bisa dipilih pada form booking baru.</p>
+        
+        <form action="" method="POST">
+            {% csrf_token %}
+            <button type="submit" style="background-color: #cc0000; color: white; border: none; padding: 6px 12px; cursor: pointer;">Ya, Hapus Lapangan</button>
+            <a href="{% url 'lapangan_index' %}" style="margin-left: 15px;">Batal</a>
+        </form>
+    </div>
+</body>
+</html>

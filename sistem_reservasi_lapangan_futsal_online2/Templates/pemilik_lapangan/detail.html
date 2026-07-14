@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Pemilik</title>
+</head>
+<body>
+    <h1>Profil Owner #501</h1>
+    <p><a href="{% url 'pemilik_index' %}">Kembali ke List</a></p>
+    <hr>
+    <p><strong>ID Pemilik:</strong> 501</p>
+    <p><strong>Nama Owner:</strong> Haji Ahmad</p>
+    <p><strong>Kontak Telepon:</strong> 085566778899</p>
+    <br>
+    <a href="{% url 'edit_pemilik' id=501 %}"><button>Ubah Informasi Kontrak</button></a>
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Laporan Keuangan</title>
+</head>
+<body>
+    <h1>Rincian Laporan #901</h1>
+    <p><a href="{% url 'laporan_index' %}">Kembali ke Daftar Laporan</a></p>
+    <hr>
+
+    <table cellpadding="5">
+        <tr>
+            <td><strong>ID Laporan:</strong></td>
+            <td>901</td>
+        </tr>
+        <tr>
+            <td><strong>ID Pemilik Lapangan:</strong></td>
+            <td>501 (Bapak Pemilik)</td>
+        </tr>
+        <tr>
+            <td><strong>ID Pembayaran Terkait:</strong></td>
+            <td>401</td>
+        </tr>
+        <tr>
+            <td><strong>Tanggal Dibuat:</strong></td>
+            <td>08 Juli 2026, 21:00 WITA</td>
+        </tr>
+        <tr>
+            <td><strong>Total Masuk Bersih:</strong></td>
+            <td><span style="color: green; font-weight: bold;">Rp 2.500.000</span></td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="{% url 'edit_laporan' id=901 %}"><button>Ubah Isi Laporan</button></a>
+</body>
+</html>

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Detail Lapangan</title>
+</head>
+<body>
+
+<h2>Detail Lapangan</h2>
+
+<p><b>ID :</b> {{ lapangan.id }}</p>
+<p><b>Nama Lapangan :</b> {{ lapangan.nama_lapangan }}</p>
+<p><b>Harga Sewa :</b> {{ lapangan.harga_sewa }}</p>
+
+<br>
+
+<a href="{% url 'lapangan' %}">
+Kembali
+</a>
+
+</body>
+</html>

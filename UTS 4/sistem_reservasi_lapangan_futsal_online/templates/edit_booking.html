@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Booking</title>
+</head>
+<body>
+
+<h2>Edit Booking</h2>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    {{ form.as_p }}
+
+    <button type="submit">Simpan Perubahan</button>
+
+</form>
+
+<br>
+
+<a href="{% url 'booking' %}">Kembali</a>
+
+</body>
+</html>

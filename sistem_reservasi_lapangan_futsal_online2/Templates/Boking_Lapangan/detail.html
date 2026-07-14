@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Transaksi Booking</title>
+</head>
+<body>
+    <h1>Detail Reservasi #101</h1>
+    <p><a href="{% url 'booking_index' %}">Kembali ke Daftar Booking</a></p>
+    <hr>
+
+    <table cellpadding="5" border="0">
+        <tr>
+            <td><strong>ID Booking:</strong></td>
+            <td>101</td>
+        </tr>
+        <tr>
+            <td><strong>ID / Nama Pelanggan:</strong></td>
+            <td>201 / Budi</td>
+        </tr>
+        <tr>
+            <td><strong>ID / Nama Lapangan:</strong></td>
+            <td>301 / Lapangan Futsal A</td>
+        </tr>
+        <tr>
+            <td><strong>Tanggal Main:</strong></td>
+            <td>10 Juli 2026</td>
+        </tr>
+        <tr>
+            <td><strong>Slot Waktu Jam:</strong></td>
+            <td>16:00 - 18:00 WITA</td>
+        </tr>
+        <tr>
+            <td><strong>Status Saat Ini:</strong></td>
+            <td><span style="background-color: yellow; padding: 2px 6px;">Menunggu Pembayaran</span></td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="{% url 'edit_booking' id=101 %}"><button>Edit Booking Ini</button></a>
+</body>
+</html>

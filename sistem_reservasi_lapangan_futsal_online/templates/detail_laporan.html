@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Laporan</title>
+</head>
+<body>
+
+<h2>Detail Laporan Transaksi</h2>
+
+<p><b>ID :</b> {{ laporan.id }}</p>
+<p><b>Pemilik :</b> {{ laporan.pemilik }}</p>
+<p><b>Pembayaran :</b> {{ laporan.pembayaran }}</p>
+<p><b>Tanggal Laporan :</b> {{ laporan.tanggal_laporan }}</p>
+<p><b>Total Pendapatan :</b> {{ laporan.total_pendapatan }}</p>
+
+<br>
+
+<a href="{% url 'laporan' %}">Kembali</a>
+
+</body>
+</html>

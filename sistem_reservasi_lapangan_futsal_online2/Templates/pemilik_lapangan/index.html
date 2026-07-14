@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head><title>Pemilik Lapangan</title></head>
+<body>
+    <h1>Modul Pemilik Lapangan</h1>
+    <p>Halaman dashboard untuk pemilik lapangan.</p>
+  
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Pemilik Lapangan</title>
+</head>
+<body>
+    <h1>Manajemen Owner / Pemilik Lapangan</h1>
+    <a href="{% url 'tambah_pemilik' %}">[+] Registrasi Pemilik Baru</a>
+    <p><a href="/">Kembali ke Beranda</a></p>
+    <hr>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID Pemilik</th>
+                <th>Nama Pemilik</th>
+                <th>No HP</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>501</td>
+                <td>Haji Ahmad</td>
+                <td>085566778899</td>
+                <td>
+                    <a href="{% url 'detail_pemilik' id=501 %}">Detail</a> | 
+                    <a href="{% url 'edit_pemilik' id=501 %}">Edit</a> | 
+                    <a href="{% url 'hapus_pemilik' id=501 %}">Hapus</a>
+                    
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

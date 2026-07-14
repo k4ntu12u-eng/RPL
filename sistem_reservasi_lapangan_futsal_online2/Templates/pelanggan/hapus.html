@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Pelanggan</title>
+</head>
+<body>
+    <h1>Konfirmasi Hapus Pelanggan</h1>
+    <hr>
+    <div style="background-color: #ffe6e6; padding: 15px; border: 1px solid #cc0000; display: inline-block;">
+        <p>Apakah Anda yakin ingin menghapus pelanggan bernama <strong>Budi Santoso</strong>?</p>
+        <form action="" method="POST">
+            {% csrf_token %}
+            <button type="submit" style="background-color: red; color: white;">Ya, Hapus</button>
+            <a href="{% url 'pelanggan_index' %}" style="margin-left: 10px;">Batal</a>
+        </form>
+    </div>
+</body>
+</html>

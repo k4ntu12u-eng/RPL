@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Pembayaran</title>
+</head>
+<body>
+    <h1>Input Data Pembayaran</h1>
+    <p><a href="{% url 'pembayaran_index' %}">Kembali</a></p>
+    <hr>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="id_booking">ID Booking:</label></td>
+                <td><input type="number" id="id_booking" name="id_booking" required></td>
+            </tr>
+            <tr>
+                <td><label for="id_admin">ID Admin Verifikator:</label></td>
+                <td><input type="number" id="id_admin" name="id_admin" required></td>
+            </tr>
+            <tr>
+                <td><label for="tanggal_bayar">Tanggal Bayar:</label></td>
+                <td><input type="date" id="tanggal_bayar" name="tanggal_bayar" required></td>
+            </tr>
+            <tr>
+                <td><label for="total_bayar">Total Bayar (Rp):</label></td>
+                <td><input type="number" id="total_bayar" name="total_bayar" required></td>
+            </tr>
+            <tr>
+                <td><label for="status_pembayaran">Status Pembayaran:</label></td>
+                <td>
+                    <select id="status_pembayaran" name="status_pembayaran">
+                        <option value="Menunggu Verifikasi">Menunggu Verifikasi</option>
+                        <option value="Terverifikasi">Terverifikasi</option>
+                        <option value="Gagal/Ditolak">Gagal/Ditolak</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Pembayaran</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

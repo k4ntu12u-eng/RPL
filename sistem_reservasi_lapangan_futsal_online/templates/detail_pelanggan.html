@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Pelanggan</title>
+</head>
+<body>
+
+<h2>Detail Pelanggan</h2>
+
+<p><b>ID :</b> {{ pelanggan.id }}</p>
+
+<p><b>Nama :</b> {{ pelanggan.nama }}</p>
+
+<p><b>No HP :</b> {{ pelanggan.no_hp }}</p>
+
+<br>
+
+<a href="{% url 'pelanggan' %}">
+    Kembali
+</a>
+
+</body>
+</html>

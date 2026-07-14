@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Pembayaran</title>
+</head>
+<body>
+
+<h2>Hapus Pembayaran</h2>
+
+<p>Apakah Anda yakin ingin menghapus data pembayaran ini?</p>
+
+<p><b>Booking :</b> {{ pembayaran.booking }}</p>
+<p><b>Total Bayar :</b> {{ pembayaran.total_bayar }}</p>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<button type="submit">Ya, Hapus</button>
+
+<a href="{% url 'pembayaran' %}">Batal</a>
+
+</form>
+
+</body>
+</html>

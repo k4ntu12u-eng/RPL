@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Pelanggan</title>
+</head>
+<body>
+    <h1>Detail Pelanggan #201</h1>
+    <p><a href="{% url 'pelanggan_index' %}">Kembali</a></p>
+    <hr>
+    <p><strong>ID Pelanggan:</strong> 201</p>
+    <p><strong>Nama Lengkap:</strong> Budi Santoso</p>
+    <p><strong>No. Handphone:</strong> 081234567890</p>
+    <br>
+    <a href="{% url 'edit_pelanggan' id=201 %}"><button>Edit Data</button></a>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Pembayaran</title>
+</head>
+<body>
+
+<h2>Detail Pembayaran</h2>
+
+<p><b>ID :</b> {{ pembayaran.id }}</p>
+<p><b>Booking :</b> {{ pembayaran.booking }}</p>
+<p><b>Admin :</b> {{ pembayaran.admin }}</p>
+<p><b>Tanggal Bayar :</b> {{ pembayaran.tanggal_bayar }}</p>
+<p><b>Total Bayar :</b> {{ pembayaran.total_bayar }}</p>
+<p><b>Status :</b> {{ pembayaran.status_pembayaran }}</p>
+
+<br>
+
+<a href="{% url 'pembayaran' %}">Kembali</a>
+
+</body>
+</html>

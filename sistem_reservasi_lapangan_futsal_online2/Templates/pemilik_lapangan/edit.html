@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Pemilik</title>
+</head>
+<body>
+    <h1>Edit Data Owner #501</h1>
+    <p><a href="{% url 'pemilik_index' %}">Batal</a></p>
+    <hr>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama">Nama Pemilik:</label></td>
+                <td><input type="text" id="nama" name="nama" value="Haji Ahmad" required></td>
+            </tr>
+            <tr>
+                <td><label for="no_hp">No. HP:</label></td>
+                <td><input type="text" id="no_hp" name="no_hp" value="085566778899" required></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Perubahan</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

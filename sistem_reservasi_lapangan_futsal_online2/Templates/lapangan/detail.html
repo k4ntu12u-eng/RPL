@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Data Lapangan</title>
+</head>
+<body>
+    <h1>Detail Lapangan #301</h1>
+    <p><a href="{% url 'lapangan_index' %}">Kembali ke Daftar Lapangan</a></p>
+    <hr>
+
+    <table cellpadding="5">
+        <tr>
+            <td><strong>ID Lapangan:</strong></td>
+            <td>301</td>
+        </tr>
+        <tr>
+            <td><strong>Nama Lapangan:</strong></td>
+            <td>Lapangan Futsal A (Sintetis)</td>
+        </tr>
+        <tr>
+            <td><strong>Harga Sewa Per Jam:</strong></td>
+            <td>Rp 150.000</td>
+        </tr>
+    </table>
+
+    <br>
+    <a href="{% url 'edit_lapangan' id=301 %}"><button>Edit Data Lapangan</button></a>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Pembayaran</title>
+</head>
+<body>
+
+<h2>Data Pembayaran</h2>
+
+<p>
+    <a href="{% url 'pembayaran_tambah' %}">Tambah Pembayaran</a> |
+    <a href="{% url 'index' %}">Kembali ke Home</a>
+</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+
+<tr>
+    <th>ID</th>
+    <th>Booking</th>
+    <th>Admin</th>
+    <th>Tanggal Bayar</th>
+    <th>Total Bayar</th>
+    <th>Status</th>
+    <th>Aksi</th>
+</tr>
+
+{% for pembayaran in data %}
+<tr>
+    <td>{{ pembayaran.id }}</td>
+    <td>{{ pembayaran.booking }}</td>
+    <td>{{ pembayaran.admin }}</td>
+    <td>{{ pembayaran.tanggal_bayar }}</td>
+    <td>{{ pembayaran.total_bayar }}</td>
+    <td>{{ pembayaran.status_pembayaran }}</td>
+    <td>
+        <a href="{% url 'pembayaran_detail' pembayaran.id %}">Detail</a> |
+        <a href="{% url 'pembayaran_edit' pembayaran.id %}">Edit</a> |
+        <a href="{% url 'pembayaran_hapus' pembayaran.id %}">Hapus</a>
+    </td>
+</tr>
+
+{% empty %}
+<tr>
+    <td colspan="7" align="center">Belum ada data.</td>
+</tr>
+{% endfor %}
+
+</table>
+
+</body>
+</html>

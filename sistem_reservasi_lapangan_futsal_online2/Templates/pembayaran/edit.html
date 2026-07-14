@@ -1,11 +1,47 @@
-{% extends 'base.html' %}
-{% block content %}
-<h2>Edit pembayaran</h2>
-
-<form method="post">
-{% csrf_token %}
-{{ form.as_p }}
-<button type="submit">Update</button>
-</form>
-
-{% endblock %}
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Edit Pembayaran</title>
+</head>
+<body>
+    <h1>Edit Record Pembayaran #401</h1>
+    <p><a href="{% url 'pembayaran_index' %}">Batal</a></p>
+    <hr>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="id_booking">ID Booking:</label></td>
+                <td><input type="number" id="id_booking" name="id_booking" value="101" required></td>
+            </tr>
+            <tr>
+                <td><label for="id_admin">ID Admin:</label></td>
+                <td><input type="number" id="id_admin" name="id_admin" value="1" required></td>
+            </tr>
+            <tr>
+                <td><label for="tanggal_bayar">Tanggal Bayar:</label></td>
+                <td><input type="date" id="tanggal_bayar" name="tanggal_bayar" value="2026-07-08" required></td>
+            </tr>
+            <tr>
+                <td><label for="total_bayar">Total Bayar (Rp):</label></td>
+                <td><input type="number" id="total_bayar" name="total_bayar" value="150000" required></td>
+            </tr>
+            <tr>
+                <td><label for="status_pembayaran">Status:</label></td>
+                <td>
+                    <select id="status_pembayaran" name="status_pembayaran">
+                        <option value="Menunggu Verifikasi">Menunggu Verifikasi</option>
+                        <option value="Terverifikasi" selected>Terverifikasi</option>
+                        <option value="Gagal/Ditolak">Gagal/Ditolak</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Update Transaksi</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

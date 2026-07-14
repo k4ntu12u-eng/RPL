@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Pemilik Lapangan</title>
+</head>
+<body>
+
+<h2>Hapus Pemilik Lapangan</h2>
+
+<p>Apakah Anda yakin ingin menghapus data berikut?</p>
+
+<p><b>Nama :</b> {{ pemilik.nama }}</p>
+<p><b>No HP :</b> {{ pemilik.no_hp }}</p>
+
+<form method="POST">
+
+{% csrf_token %}
+
+<button type="submit">Ya, Hapus</button>
+
+<a href="{% url 'pemilik' %}">Batal</a>
+
+</form>
+
+</body>
+</html>

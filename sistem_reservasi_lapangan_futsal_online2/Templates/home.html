@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistem Informasi Manajemen Lapangan</title>
+</head>
+<body>
+    <h1>Menu Utama Aplikasi</h1>
+    <ul>
+        <li><a href="{% url 'pelanggan_index' %}">Pelanggan</a></li>
+        <li><a href="{% url 'lapangan_index' %}">Lapangan</a></li>
+        <li><a href="{% url 'booking_index' %}">Booking</a></li>
+        <li><a href="{% url 'admin_panel' %}">Admin</a></li>
+        <li><a href="{% url 'pembayaran_index' %}">Pembayaran</a></li>
+        <li><a href="{% url 'pemilik_lapangan_index' %}">Pemilik Lapangan</a></li>
+        <li><a href="{% url 'laporan_transaksi_index' %}">Laporan Transaksi</a></li>
+    </ul>
+</body>
+</html>

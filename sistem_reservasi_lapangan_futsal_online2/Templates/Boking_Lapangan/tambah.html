@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Booking Lapangan</title>
+</head>
+<body>
+    <h1>Buat Reservasi / Booking Baru</h1>
+    <p><a href="{% url 'booking_index' %}">Kembali ke Daftar Booking</a></p>
+    <hr>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="id_pelanggan">ID Pelanggan:</label></td>
+                <td><input type="number" id="id_pelanggan" name="id_pelanggan" required placeholder="Contoh: 201"></td>
+            </tr>
+            <tr>
+                <td><label for="id_lapangan">ID Lapangan:</label></td>
+                <td><input type="number" id="id_lapangan" name="id_lapangan" required placeholder="Contoh: 301"></td>
+            </tr>
+            <tr>
+                <td><label for="tanggal_main">Tanggal Main:</label></td>
+                <td><input type="date" id="tanggal_main" name="tanggal_main" required></td>
+            </tr>
+            <tr>
+                <td><label for="slot_waktu">Slot Waktu:</label></td>
+                <td>
+                    <select id="slot_waktu" name="slot_waktu">
+                        <option value="08:00 - 10:00">08:00 - 10:00</option>
+                        <option value="10:00 - 12:00">10:00 - 12:00</option>
+                        <option value="16:00 - 18:00">16:00 - 18:00</option>
+                        <option value="19:00 - 21:00">19:00 - 21:00</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="status_booking">Status Awal:</label></td>
+                <td>
+                    <select id="status_booking" name="status_booking">
+                        <option value="Menunggu Pembayaran">Menunggu Pembayaran</option>
+                        <option value="Lunas">Lunas</option>
+                        <option value="Dibatalkan">Dibatalkan</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Booking</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

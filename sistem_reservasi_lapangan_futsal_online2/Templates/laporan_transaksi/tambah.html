@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Buat Laporan Baru</title>
+</head>
+<body>
+    <h1>Buat Rekap Laporan Baru</h1>
+    <p><a href="{% url 'laporan_transaksi_index' %}">Kembali ke Daftar Laporan</a></p>
+    <hr>
+
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="id_pemilik">ID Pemilik Lapangan:</label></td>
+                <td><input type="number" id="id_pemilik" name="id_pemilik" required placeholder="Contoh: 501"></td>
+            </tr>
+            <tr>
+                <td><label for="id_pembayaran">ID Pembayaran Referensi:</label></td>
+                <td><input type="number" id="id_pembayaran" name="id_pembayaran" required placeholder="Contoh: 401"></td>
+            </tr>
+            <tr>
+                <td><label for="tanggal_laporan">Tanggal Laporan:</label></td>
+                <td><input type="datetime-local" id="tanggal_laporan" name="tanggal_laporan" required></td>
+            </tr>
+            <tr>
+                <td><label for="total_pendapatan">Total Pendapatan (Rp):</label></td>
+                <td><input type="number" id="total_pendapatan" name="total_pendapatan" required placeholder="Contoh: 2500000"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Simpan Laporan</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

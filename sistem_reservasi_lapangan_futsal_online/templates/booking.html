@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Data Booking</title>
+</head>
+<body>
+
+<h2>Data Booking</h2>
+
+<p>
+    <a href="{% url 'booking_tambah' %}">Tambah Booking</a> |
+    <a href="{% url 'index' %}">Kembali ke Home</a>
+</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+    <tr>
+        <th>ID</th>
+        <th>Pelanggan</th>
+        <th>Lapangan</th>
+        <th>Tanggal Main</th>
+        <th>Slot Waktu</th>
+        <th>Status Booking</th>
+        <th>Aksi</th>
+    </tr>
+
+    {% for booking in data %}
+    <tr>
+        <td>{{ booking.id }}</td>
+        <td>{{ booking.pelanggan }}</td>
+        <td>{{ booking.lapangan }}</td>
+        <td>{{ booking.tanggal_main }}</td>
+        <td>{{ booking.slot_waktu }}</td>
+        <td>{{ booking.status_booking }}</td>
+        <td>
+            <a href="{% url 'booking_detail' booking.id %}">Detail</a> |
+            <a href="{% url 'booking_edit' booking.id %}">Edit</a> |
+            <a href="{% url 'booking_hapus' booking.id %}">Hapus</a>
+        </td>
+    </tr>
+    {% empty %}
+    <tr>
+        <td colspan="7" align="center">Belum ada data.</td>
+    </tr>
+    {% endfor %}
+
+</table>
+
+</body>
+</html>

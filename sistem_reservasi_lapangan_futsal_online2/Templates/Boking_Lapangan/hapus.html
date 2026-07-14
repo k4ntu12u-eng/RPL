@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Konfirmasi Pembatalan Booking</title>
+</head>
+<body>
+    <h1>Hapus / Batalkan Jadwal Booking</h1>
+    <hr>
+
+    <div style="background-color: #ffe6e6; padding: 15px; border: 1px solid #cc0000; display: inline-block;">
+        <p>Apakah Anda yakin akan menghapus data booking <strong>ID #101</strong> untuk jadwal tanggal <strong>2026-07-10</strong>?</p>
+        <p>Tindakan ini akan mengosongkan slot waktu lapangan terkait.</p>
+        
+        <form action="" method="POST">
+            {% csrf_token %}
+            <button type="submit" style="background-color: #cc0000; color: white; border: none; padding: 5px 10px; cursor: pointer;">Ya, Hapus Data</button>
+            <a href="{% url 'booking_index' %}" style="margin-left: 15px;">Kembali/Batal</a>
+        </form>
+    </div>
+</body>
+</html>

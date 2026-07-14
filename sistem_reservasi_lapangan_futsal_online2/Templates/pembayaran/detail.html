@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Detail Pembayaran</title>
+</head>
+<body>
+    <h1>Detail Pembayaran #401</h1>
+    <p><a href="{% url 'pembayaran_index' %}">Kembali</a></p>
+    <hr>
+    <p><strong>ID Pembayaran:</strong> 401</p>
+    <p><strong>ID Booking Acuan:</strong> 101</p>
+    <p><strong>Admin Verifikator:</strong> ID #1</p>
+    <p><strong>Tanggal Transaksi:</strong> 08 Juli 2026</p>
+    <p><strong>Jumlah Dana:</strong> Rp 150.000</p>
+    <p><strong>Status Konfirmasi:</strong> Terverifikasi</p>
+    <br>
+    <a href="{% url 'edit_pembayaran' id=401 %}"><button>Edit Status / Nominal</button></a>
+</body>
+</html>

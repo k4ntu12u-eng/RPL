@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hapus Admin</title>
+</head>
+<body>
+
+<h2>Hapus Admin</h2>
+
+<p>Apakah Anda yakin ingin menghapus data admin berikut?</p>
+
+<p><b>Nama:</b> {{ admin.nama }}</p>
+<p><b>Peran:</b> {{ admin.peran }}</p>
+
+<form method="POST">
+
+    {% csrf_token %}
+
+    <button type="submit">Ya, Hapus</button>
+    <a href="{% url 'admin' %}">Batal</a>
+
+</form>
+
+</body>
+</html>

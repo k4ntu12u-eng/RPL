@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tambah Panitia</title>
+</head>
+<body>
+
+<h2>TAMBAH PANITIA</h2>
+
+<hr>
+
+<a href="/panitia/">Kembali ke Data panitia</a>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Tambah Pemilik</title>
+</head>
+<body>
+    <h1>Registrasi Pemilik Lapangan</h1>
+    <p><a href="{% url 'pemilik_index' %}">Kembali</a></p>
+    <hr>
+    <form action="" method="POST">
+        {% csrf_token %}
+        <table cellpadding="5">
+            <tr>
+                <td><label for="nama">Nama Pemilik:</label></td>
+                <td><input type="text" id="nama" name="nama" required></td>
+            </tr>
+            <tr>
+                <td><label for="no_hp">No. HP:</label></td>
+                <td><input type="text" id="no_hp" name="no_hp" required></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td><button type="submit">Daftarkan Owner</button></td>
+            </tr>
+        </table>
+    </form>
+</body>
+</html>

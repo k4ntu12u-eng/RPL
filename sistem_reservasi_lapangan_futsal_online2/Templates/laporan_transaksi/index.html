@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Laporan Transaksi</title>
+</head>
+<body>
+    <h1>Manajemen Laporan Transaksi</h1>
+    
+    <p><a href="{% url 'tambah_laporan' %}">[+] Buat Rekap Laporan Baru</a></p>
+    <p><a href="/">Kembali ke Beranda</a></p>
+
+    <hr>
+
+    <h3>Arsip Rekap Laporan Keuangan</h3>
+    <table border="1" cellpadding="5" cellspacing="0">
+        <thead>
+            <tr>
+                <th>ID Laporan</th>
+                <th>ID Pemilik</th>
+                <th>ID Pembayaran</th>
+                <th>Tanggal Rekap</th>
+                <th>Total Pendapatan</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>901</td>
+                <td>501 (Pak Haji)</td>
+                <td>401</td>
+                <td>2026-07-08</td>
+                <td>Rp 2.500.000</td>
+                <td>
+                    <a href="{% url 'detail_laporan' id=901 %}">Detail</a> | 
+                    <a href="{% url 'edit_laporan' id=901 %}">Edit</a> | 
+                    <a href="{% url 'hapus_laporan' id=901 %}">Hapus</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</body>
+</html>

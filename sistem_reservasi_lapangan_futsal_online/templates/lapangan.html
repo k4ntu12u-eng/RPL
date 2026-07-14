@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+</head>
+<body>
+
+<h2>{{ title }}</h2>
+
+<a href="{% url 'lapangan_tambah' %}">
+    Tambah Lapangan
+</a>
+
+<br><br>
+
+<table border="1" cellpadding="8">
+
+<tr>
+    <th>ID</th>
+    <th>Nama Lapangan</th>
+    <th>Harga Sewa</th>
+    <th>Aksi</th>
+</tr>
+
+{% for i in data %}
+<tr>
+    <td>{{ i.id }}</td>
+    <td>{{ i.nama_lapangan }}</td>
+    <td>{{ i.harga_sewa }}</td>
+
+    <td>
+        <a href="{% url 'lapangan_detail' i.id %}">Detail</a> |
+        <a href="{% url 'lapangan_edit' i.id %}">Edit</a> |
+        <a href="{% url 'lapangan_hapus' i.id %}">Hapus</a>
+    </td>
+</tr>
+
+{% empty %}
+<tr>
+    <td colspan="4">Belum ada data.</td>
+</tr>
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="{% url 'index' %}">
+    Kembali ke Home
+</a>
+
+</body>
+</html>
